@@ -1,0 +1,18 @@
+[
+  {
+    "Request": "POST /create-user",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_1",
+      "name": "Bob"
+    }
+  },
+  {
+    "Request": "GET /get-user/Guid_1",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_1",
+      "name": "Bob"
+    }
+  }
+]

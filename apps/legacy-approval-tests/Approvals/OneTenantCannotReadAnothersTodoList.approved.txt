@@ -1,0 +1,26 @@
+[
+  {
+    "Request": "POST /create-user",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_1",
+      "name": "Bob"
+    }
+  },
+  {
+    "Request": "POST /create-todo-list",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_2"
+    }
+  },
+  {
+    "Request": "GET /get-todo-list/Guid_2",
+    "Status": 404,
+    "Body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.5",
+      "title": "Not Found",
+      "status": 404
+    }
+  }
+]

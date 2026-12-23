@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/apps/" />
+  <Folder Name="/apps/legacy/">
+    <Project Path="apps/legacy/Legacy.csproj" />
+  </Folder>
+  <Folder Name="/apps/identity-service/">
+    <Project Path="apps/identity-service/IdentityService.csproj" />
+  </Folder>
+  <Folder Name="/apps/legacy-approval-tests/">
+    <Project Path="apps/legacy-approval-tests/LegacyApprovalTests.csproj" />
+  </Folder>
+  <Folder Name="/libs/" />
+  <Folder Name="/libs/application-agnostic/server/">
+    <Project Path="libs/application-agnostic/server/Server.csproj" />
+  </Folder>
+  <Folder Name="/libs/application-agnostic/repository/">
+    <Project Path="libs/application-agnostic/repository/Repository.csproj" />
+  </Folder>
+  <Folder Name="/libs/identity-contracts/">
+    <Project Path="libs/identity-contracts/IdentityContracts.csproj" />
+  </Folder>
+  <Folder Name="/libs/identity/">
+    <Project Path="libs/identity/Identity.csproj" />
+  </Folder>
+  <Folder Name="/libs/todo/">
+    <Project Path="libs/todo/Todo.csproj" />
+  </Folder>
+</Solution>

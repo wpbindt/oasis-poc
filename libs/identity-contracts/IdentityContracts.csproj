@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Oasis.Identity.Contracts</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Deliberately tiny: the messages the legacy app sends across the seam, and
+       nothing else. The legacy domain references this; it never references the
+       service that answers them. -->
+
+  <ItemGroup>
+    <ProjectReference Include="../application-agnostic/server/Server.csproj" />
+  </ItemGroup>
+
+</Project>

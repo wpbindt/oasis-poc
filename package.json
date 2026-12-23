@@ -1,0 +1,12 @@
+{
+  "name": "@oasis/source",
+  "version": "0.0.0",
+  "license": "MIT",
+  "private": true,
+  "devDependencies": {
+    "@nx/dotnet": "24.0.6",
+    "nx": "24.0.4",
+    "prettier": "~3.6.2"
+  },
+  "packageManager": "pnpm@11.26.0"
+}

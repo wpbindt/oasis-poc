@@ -1,0 +1,28 @@
+[
+  {
+    "Request": "POST /create-user",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_1",
+      "name": "Bob"
+    }
+  },
+  {
+    "Request": "POST /create-todo-list",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_2"
+    }
+  },
+  {
+    "Request": "GET /get-todo-list/Guid_2",
+    "Status": 200,
+    "Body": {
+      "userName": "Bob",
+      "tasks": [
+        "buy beans",
+        "grind beans"
+      ]
+    }
+  }
+]

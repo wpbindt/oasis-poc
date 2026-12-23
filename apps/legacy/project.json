@@ -1,0 +1,47 @@
+{
+  "name": "legacy",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/legacy",
+  "tags": [],
+  "targets": {
+    "serve": {
+      "continuous": true,
+      "executor": "nx:run-commands",
+      "dependsOn": ["db"],
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "dotnet run --project apps/legacy/Legacy.csproj",
+        "env": {
+          "ASPNETCORE_URLS": "http://localhost:5180"
+        }
+      }
+    },
+    "watch": {
+      "continuous": true,
+      "executor": "nx:run-commands",
+      "dependsOn": ["db"],
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "dotnet watch --no-hot-reload run --project apps/legacy/Legacy.csproj",
+        "env": {
+          "ASPNETCORE_URLS": "http://localhost:5180"
+        }
+      }
+    },
+    "db": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "docker compose up -d --wait"
+      }
+    },
+    "add-migration": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "dotnet ef migrations add {args.name} --project apps/legacy/Legacy.csproj --output-dir Infrastructure/Migrations"
+      }
+    }
+  }
+}

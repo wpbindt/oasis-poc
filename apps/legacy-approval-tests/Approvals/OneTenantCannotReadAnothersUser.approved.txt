@@ -1,0 +1,24 @@
+[
+  {
+    "Request": "POST /create-user",
+    "Status": 200,
+    "Body": {
+      "id": "Guid_1",
+      "name": "Bob"
+    }
+  },
+  {
+    "Request": "GET /get-user/Guid_1",
+    "Status": 400,
+    "Body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "request": [
+          "No such user."
+        ]
+      }
+    }
+  }
+]

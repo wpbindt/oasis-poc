@@ -1,0 +1,7 @@
+{
+  "name": "repository",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/application-agnostic/repository",
+  "tags": []
+}

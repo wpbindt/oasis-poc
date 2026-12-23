@@ -1,0 +1,8 @@
+autoInstallPeers: true
+allowBuilds:
+  nx: true
+  '@parcel/watcher': false
+  unrs-resolver: false
+  esbuild: false
+  lmdb: false
+  msgpackr-extract: false

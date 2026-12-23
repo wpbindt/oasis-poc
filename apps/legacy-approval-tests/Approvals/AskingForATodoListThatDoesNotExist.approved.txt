@@ -1,0 +1,11 @@
+[
+  {
+    "Request": "GET /get-todo-list/Guid_1",
+    "Status": 404,
+    "Body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.5",
+      "title": "Not Found",
+      "status": 404
+    }
+  }
+]

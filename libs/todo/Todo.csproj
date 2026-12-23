@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Oasis.Todo</RootNamespace>
+  </PropertyGroup>
+
+  <!-- No test scaffolding here, unlike the sibling libraries: the legacy side is
+       covered by the approval tests in apps/legacy-approval-tests, and the test
+       platform fails any run that discovers no tests. Add OutputType/
+       TestingPlatformDotnetTestSupport and xunit.v3 back together with the first
+       unit test. -->
+
+  <ItemGroup>
+    <!-- The legacy domain knows the identity service's messages. It does not, and must
+         not, know the project that answers them. -->
+    <ProjectReference Include="../identity-contracts/IdentityContracts.csproj" />
+    <ProjectReference Include="../application-agnostic/server/Server.csproj" />
+    <ProjectReference Include="../application-agnostic/repository/Repository.csproj" />
+  </ItemGroup>
+
+</Project>

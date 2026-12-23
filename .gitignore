@@ -1,0 +1,36 @@
+# compiled output
+dist
+tmp
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+*.launch
+.settings/
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs
+.claude/settings.local.json
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Verify writes these next to the approved files when a scenario does not match.
+*.received.*

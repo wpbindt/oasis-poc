@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>Oasis.Legacy.ApprovalTests</RootNamespace>
+    <!-- xUnit v3 runs on Microsoft.Testing.Platform, which the .NET 10 SDK
+         requires `dotnet test` to opt into explicitly. -->
+    <OutputType>Exe</OutputType>
+    <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="4.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Both hosts, because these tests run the real applications: the legacy app
+         always, and the extracted identity service when the seam is over the wire. -->
+    <ProjectReference Include="../legacy/Legacy.csproj" />
+    <ProjectReference Include="../identity-service/IdentityService.csproj" />
+  </ItemGroup>
+
+</Project>

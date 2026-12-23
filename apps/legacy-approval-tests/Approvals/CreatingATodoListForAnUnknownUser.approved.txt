@@ -1,0 +1,16 @@
+[
+  {
+    "Request": "POST /create-todo-list",
+    "Status": 400,
+    "Body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "request": [
+          "No such user."
+        ]
+      }
+    }
+  }
+]

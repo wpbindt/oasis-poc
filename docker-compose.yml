@@ -1,0 +1,29 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    container_name: oasis-sqlserver
+    environment:
+      ACCEPT_EULA: 'Y'
+      MSSQL_SA_PASSWORD: 'Oasis1234!'
+    ports:
+      - '1434:1433'
+    healthcheck:
+      # `docker compose up --wait` blocks on this, so the apps can start the
+      # moment the database accepts logins.
+      test:
+        - CMD
+        - /opt/mssql-tools18/bin/sqlcmd
+        - -C
+        - -S
+        - localhost
+        - -U
+        - sa
+        - -P
+        - Oasis1234!
+        - -Q
+        - SELECT 1
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 10s
